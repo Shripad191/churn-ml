@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+.env/
+.venv/
+env/
+venv/
+*.sqlite
+*.db
+
+# Data & outputs
+/data/churn.db
+/data/interim/*
+/models/*
+/reports/*
+/notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
